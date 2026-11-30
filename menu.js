@@ -48,5 +48,12 @@ var data = {
   ],
   bolosMassas: ["Branca tradicional", "Chocolate 50% cacau", "Red Velvet"],
   bolosRecheiosSimples: ["Ninho", "Brigadeiro tradicional", "Mousse de morango", "Mousse de maracujá", "Mousse de limão", "Bombom", "Beijinho", "Paçoca", "Mousse de Oreo"],
-  bolosRecheiosPremium: ["Nata com morango", "Ninho com Nutella", "Ferrero Rocher", "Brigadeiro c/ frutas vermelhas", "Churros", "Coco queimado c/ doce de leite", "Nata com pêssego", "Pistache c/ frutas vermelhas", "Prestígio"]
+  bolosRecheiosPremium: ["Nata com morango", "Ninho com Nutella", "Ferrero Rocher", "Brigadeiro c/ frutas vermelhas", "Churros", "Coco queimado c/ doce de leite", "Nata com pêssego", "Pistache c/ frutas vermelhas", "Prestígio"],
+  bolosFotos: [
+    "Captura%20de%20tela%202026-11-30%20172724.png",
+    "Captura%20de%20tela%202026-11-30%20172737.png",
+    "Captura%20de%20tela%202026-11-30%20172746.png",
+    "Captura%20de%20tela%202026-11-30%20172754.png",
+    "Captura%20de%20tela%202026-11-30%20172802.png"
+  ]
 };
