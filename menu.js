@@ -1,7 +1,7 @@
 var data = {
   brownies: [
-    ["Brownie Simples", "7x7", 12],
-    ["Brownie Duplo Simples", "7x7", 19.90]
+    ["Brownie Simples", "7x7", 12, "Captura%20de%20tela%202026-11-30%20165816.png"],
+    ["Brownie Duplo Simples", "7x7", 19.90, "Captura%20de%20tela%202026-11-30%20165816.png"]
   ],
   recheados: [
     ["Brownie Recheado de Ninho", "7x7", 17.90, "Captura%20de%20tela%202026-11-30%20165809.png"],
