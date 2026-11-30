@@ -135,6 +135,11 @@
     .pix .pix-titular { color: var(--ink); font-weight: 700; font-size: 14px; margin: 4px 0 2px }
     .pix .pix-aviso { color: var(--muted); font-size: 12.5px; margin-top: 8px }
 
+    .pagamento { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; margin-top: 18px; text-align: center }
+    .pagamento .pag-tit { font-family: 'Pacifico', cursive; font-size: 22px; color: var(--accent); margin: 0 0 12px }
+    .pagamento .pag-opts { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px }
+    .pagamento .pag-opt { display: inline-flex; align-items: center; gap: 7px; background: #fdf2f7; border: 1px solid var(--line); color: var(--ink); font-weight: 700; font-size: 14px; padding: 9px 16px; border-radius: 999px }
+
     .mapa { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; margin-top: 18px; text-align: center; display: none }
     .mapa .mapa-tit { font-family: 'Pacifico', cursive; font-size: 24px; color: var(--accent); margin: 0 0 4px }
     .mapa .mapa-end { color: var(--ink); font-weight: 700; font-size: 15px; margin: 0 0 12px }
@@ -261,6 +266,15 @@
       <p class="pix-aviso">Após o Pix, mande o comprovante no WhatsApp para confirmar seu pedido.</p>
     </div>
 
+    <div class="pagamento">
+      <p class="pag-tit">💳 Formas de Pagamento</p>
+      <div class="pag-opts">
+        <span class="pag-opt">📲 Pix</span>
+        <span class="pag-opt">💵 Dinheiro</span>
+        <span class="pag-opt">💳 Cartão</span>
+      </div>
+    </div>
+
     <div class="mapa" id="mapa-box">
       <p class="mapa-tit">📍 Onde nos encontrar</p>
       <p class="mapa-end" id="mapa-end"></p>
@@ -307,8 +321,8 @@
   <script>
     var WHATS = "5551984591423";
     var INSTA = "";
-    var PIX_CHAVE = "";
-    var PIX_TITULAR = "";
+    var PIX_CHAVE = "59817029000103";
+    var PIX_TITULAR = "Francielli Flores Freitas";
     var ENDERECO = "";
     var qty = {};
 
