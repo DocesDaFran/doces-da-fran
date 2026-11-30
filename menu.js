@@ -11,7 +11,7 @@ var data = {
   ],
   brigadeiroes: [
     ["Brigadeirão de Ninho com Nutella", "", 17.99],
-    ["Brigadeirão Tradicional", "", 15],
+    ["Brigadeirão Tradicional", "", 15, "Captura%20de%20tela%202026-11-30%20165827.png"],
     ["Brigadeirão de Ninho com Uva Verde", "", 17.99]
   ],
   copos: [
