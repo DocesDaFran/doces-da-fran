@@ -18,7 +18,7 @@ var data = {
     ["Copo de Brigadeiro", "", 19.90],
     ["Copo Casadinho", "", 19.90],
     ["Copo de Ninho com Nutella", "", 23.90],
-    ["Copo Surpresa de Uva", "", 19.90]
+    ["Copo Surpresa de Uva", "", 19.90, "Captura%20de%20tela%202026-11-30%20165837.png"]
   ],
   tortas: [
     ["Torta Recheada de Brigadeiro", "rende 15 fatias • 1 camada de recheio + cobertura • retangular", 75.90],
