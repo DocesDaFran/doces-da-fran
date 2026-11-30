@@ -55,5 +55,23 @@ var data = {
     "Captura%20de%20tela%202026-11-30%20172746.png",
     "Captura%20de%20tela%202026-11-30%20172754.png",
     "Captura%20de%20tela%202026-11-30%20172802.png"
-  ]
+  ],
+  natalBolos: [
+    ["Bolo Recheado P", "serve 7 a 10 pessoas", 90],
+    ["Bolo Recheado M", "serve 15 a 18 pessoas", 130],
+    ["Bolo Recheado G", "serve 26 a 30 pessoas", 190]
+  ],
+  natalSalgados: [
+    ["Salgado P", "serve 7 a 10 pessoas", 60],
+    ["Salgado M", "serve 15 a 18 pessoas", 80],
+    ["Salgado G", "serve 26 a 30 pessoas", 110]
+  ],
+  natalTortas: [
+    ["Torta Doce P", "serve 7 a 10 pessoas", 70],
+    ["Torta Doce M", "serve 15 a 18 pessoas", 90],
+    ["Torta Doce G", "serve 26 a 30 pessoas", 110]
+  ],
+  natalSaboresBolos: ["Red Velvet", "Casadinho (brigadeiro e ninho)", "Brigadeiro (massa chocolate)", "Ninho (massa baunilha)", "Ninho com morango", "Prestígio"],
+  natalSaboresSalgados: ["Torta Fria (frango)", "Empadão (frango com Catupiry)"],
+  natalSaboresTortas: ["Chocolate trufado", "Bombom", "Morango com suspiro", "Torta de limão", "Banoffe", "Surpresa de uva"]
 };
