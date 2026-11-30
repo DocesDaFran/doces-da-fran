@@ -14,6 +14,12 @@ var data = {
     ["Brigadeirão Tradicional", "", 15, "Captura%20de%20tela%202026-11-30%20165827.png"],
     ["Brigadeirão de Ninho com Uva Verde", "", 17.99]
   ],
+  brigadeirosCento: [
+    ["Cento de Brigadeiro Tradicional", "100 unidades • escolha o sabor", 99.90],
+    ["Cento de Brigadeiro Gourmet", "100 unidades • escolha o sabor", 129.90]
+  ],
+  brigadeirosSaboresTrad: ["Beijinho", "Morango", "Chocolate", "Ninho"],
+  brigadeirosSaboresGourmet: ["Ninho com Nutella", "MMs", "Ferrero Rocher", "Kitkat", "Churros", "Casadinho", "Oreo"],
   copos: [
     ["Copo de Brigadeiro", "", 19.90, "Captura%20de%20tela%202026-11-30%20165852.png"],
     ["Copo Casadinho", "", 19.90, "Captura%20de%20tela%202026-11-30%20165857.png"],
