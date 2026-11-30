@@ -102,6 +102,11 @@
     .listas li { font-size: 14px; margin: 3px 0; color: var(--ink) }
     .listas .sub { color: var(--accent2); font-weight: 800; font-size: 12px; text-transform: uppercase; letter-spacing: .4px; margin: 2px 0 4px }
 
+    .galeria { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 6px 0 10px }
+    .galeria img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 14px; border: 1px solid var(--line); cursor: pointer; background: #fdf2f7; box-shadow: 0 3px 10px rgba(214,104,143,.1); transition: transform .2s ease }
+    .galeria img:hover { transform: scale(1.03) }
+    .galeria-tit { text-align: center; color: var(--accent2); font-weight: 800; font-size: 13px; text-transform: uppercase; letter-spacing: .4px; margin: 10px 0 6px }
+
     .aviso-bolo { background: #fdf2f7; border: 1px dashed var(--accent2); border-radius: 14px; padding: 12px 16px; margin: 4px 0 8px; font-size: 13.5px; font-weight: 600; color: var(--ink); text-align: center }
 
     .reveal { opacity: 0; transform: translateY(16px); transition: opacity .5s ease, transform .5s ease }
@@ -210,6 +215,8 @@
     <div class="cat-wrap"><div class="cat">🎂 Bolos</div></div>
     <p class="cat-nota">Sob encomenda • escolha tamanho, massa e até 2 recheios 🎉</p>
     <div class="aviso-bolo">🎀 Topos de bolo já inclusos no valor! • Escolha até dois sabores de recheio</div>
+    <p class="galeria-tit reveal">📸 Alguns dos nossos bolos</p>
+    <div class="galeria reveal" id="bolos-fotos"></div>
     <div id="bolos-redondos" class="bolo-card reveal"></div>
     <div id="bolos-retangulares" class="bolo-card reveal"></div>
     <div class="listas">
@@ -398,12 +405,23 @@
       arr.forEach(function (x) { var li = document.createElement("li"); li.textContent = x; ul.appendChild(li); });
     }
 
+    function renderGaleria(id, arr) {
+      var box = document.getElementById(id);
+      if (!box || !arr) return;
+      arr.forEach(function (src) {
+        var im = document.createElement("img"); im.src = src; im.alt = "Bolo Doces da Fran"; im.loading = "lazy";
+        im.onclick = function () { abrirImagem(src); };
+        box.appendChild(im);
+      });
+    }
+
     render("brownies", "brownies", data.brownies);
     render("recheados", "recheados", data.recheados);
     render("brigadeiroes", "brigadeiroes", data.brigadeiroes);
     render("copos", "copos", data.copos);
     render("tortas", "tortas", data.tortas);
 
+    renderGaleria("bolos-fotos", data.bolosFotos);
     renderBoloTabela("bolos-redondos", "⭕ Redondos", data.bolosRedondos);
     renderBoloTabela("bolos-retangulares", "▭ Retangulares", data.bolosRetangulares);
     renderLista("bolos-massas", data.bolosMassas);
