@@ -1,0 +1,27 @@
+var data = {
+  brownies: [
+    ["Brownie Simples", "7x7", 12],
+    ["Brownie Duplo Simples", "7x7", 19.90]
+  ],
+  recheados: [
+    ["Brownie Recheado de Ninho", "7x7", 17.90],
+    ["Brownie Recheado de Brigadeiro Tradicional", "7x7", 17.90],
+    ["Brownie Recheado de Ninho com Nutella", "7x7", 20.90],
+    ["Brownie Recheado Casadinho", "7x7", 17.90]
+  ],
+  brigadeiroes: [
+    ["Brigadeirão de Ninho com Nutella", "", 17.99],
+    ["Brigadeirão Tradicional", "", 15],
+    ["Brigadeirão de Ninho com Uva Verde", "", 17.99]
+  ],
+  copos: [
+    ["Copo de Brigadeiro", "", 19.90],
+    ["Copo Casadinho", "", 19.90],
+    ["Copo de Ninho com Nutella", "", 23.90],
+    ["Copo Surpresa de Uva", "", 19.90]
+  ],
+  tortas: [
+    ["Torta Recheada de Brigadeiro", "rende 15 fatias • 1 camada de recheio + cobertura • retangular", 75.90],
+    ["Torta Recheada de Brigadeiro de Ninho", "rende 15 fatias • 1 camada de recheio + cobertura • retangular", 75.90]
+  ]
+};
