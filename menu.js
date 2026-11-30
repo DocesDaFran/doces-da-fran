@@ -4,7 +4,7 @@ var data = {
     ["Brownie Duplo Simples", "7x7", 19.90]
   ],
   recheados: [
-    ["Brownie Recheado de Ninho", "7x7", 17.90],
+    ["Brownie Recheado de Ninho", "7x7", 17.90, "Captura%20de%20tela%202026-11-30%20165809.png"],
     ["Brownie Recheado de Brigadeiro Tradicional", "7x7", 17.90],
     ["Brownie Recheado de Ninho com Nutella", "7x7", 20.90],
     ["Brownie Recheado Casadinho", "7x7", 17.90]
