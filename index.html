@@ -218,6 +218,15 @@
     <p class="cat-nota">Cremosos e irresistíveis 💛</p>
     <div id="brigadeiroes"></div>
 
+    <div class="cat-wrap"><div class="cat">🍫 Brigadeiros</div></div>
+    <p class="cat-nota">Vendidos por cento (100 unidades) • escolha o sabor ao pedir 💗</p>
+    <div id="brigadeiros-cento"></div>
+    <div class="listas">
+      <div class="bloco reveal"><h4>🍫 Tradicional</h4><div class="sub">R$ 99,90 o cento</div><ul id="brig-sabores-trad"></ul></div>
+      <div class="bloco reveal"><h4>✨ Gourmet</h4><div class="sub">R$ 129,90 o cento</div><ul id="brig-sabores-gourmet"></ul></div>
+    </div>
+    <div class="aviso-bolo">💖 Brigadeiros personalizados: valor a combinar pelo WhatsApp!</div>
+
     <div class="cat-wrap"><div class="cat">🥤 Copos da Felicidade</div></div>
     <p class="cat-nota">Pura felicidade em cada colherada ✨</p>
     <div id="copos"></div>
@@ -281,7 +290,7 @@
       <label for="c-tel">Telefone / WhatsApp</label>
       <input id="c-tel" type="tel" placeholder="(00) 90000-0000">
       <label for="c-obs">Observações (opcional)</label>
-      <input id="c-obs" type="text" placeholder="Ex: data de entrega, recado...">
+      <input id="c-obs" type="text" placeholder="Ex: sabor do brigadeiro, data de entrega...">
     </div>
     <div class="drawer-rodape">
       <button class="btn" id="finalizar">Enviar pedido no WhatsApp</button>
@@ -432,8 +441,12 @@
     render("brownies", "brownies", data.brownies);
     render("recheados", "recheados", data.recheados);
     render("brigadeiroes", "brigadeiroes", data.brigadeiroes);
+    render("brigadeiros-cento", "brigadeiros-cento", data.brigadeirosCento);
     render("copos", "copos", data.copos);
     render("tortas", "tortas", data.tortas);
+
+    renderLista("brig-sabores-trad", data.brigadeirosSaboresTrad);
+    renderLista("brig-sabores-gourmet", data.brigadeirosSaboresGourmet);
 
     renderGaleria("bolos-fotos", data.bolosFotos);
     renderBoloTabela("bolos-redondos", "⭕ Redondos", data.bolosRedondos);
