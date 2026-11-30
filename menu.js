@@ -23,5 +23,30 @@ var data = {
   tortas: [
     ["Torta Recheada de Brigadeiro", "rende 15 fatias • 1 camada de recheio + cobertura • retangular", 75.90],
     ["Torta Recheada de Brigadeiro de Ninho", "rende 15 fatias • 1 camada de recheio + cobertura • retangular", 75.90]
-  ]
+  ],
+  bolosRedondos: [
+    ["10cm • 10 fatias", "Simples", 99.90],
+    ["10cm • 10 fatias", "Premium", 119.90],
+    ["15cm • 15 fatias", "Simples", 149.90],
+    ["15cm • 15 fatias", "Premium", 189.90],
+    ["20cm • 30 fatias", "Simples", 199.90],
+    ["20cm • 30 fatias", "Premium", 229.90],
+    ["25cm • 50 fatias", "Simples", 279.90],
+    ["25cm • 50 fatias", "Premium", 309.90],
+    ["32cm • 75 fatias", "Simples", 359.90],
+    ["32cm • 75 fatias", "Premium", 399.90]
+  ],
+  bolosRetangulares: [
+    ["10x24 • 15 fatias", "Simples", 149.90],
+    ["10x24 • 15 fatias", "Premium", 189.90],
+    ["25x30 • 30 fatias", "Simples", 199.90],
+    ["25x30 • 30 fatias", "Premium", 229.90],
+    ["30x40 • 50 fatias", "Simples", 279.90],
+    ["30x40 • 50 fatias", "Premium", 309.90],
+    ["35x45 • 80 fatias", "Simples", 389.90],
+    ["35x45 • 80 fatias", "Premium", 409.90]
+  ],
+  bolosMassas: ["Branca tradicional", "Chocolate 50% cacau", "Red Velvet"],
+  bolosRecheiosSimples: ["Ninho", "Brigadeiro tradicional", "Mousse de morango", "Mousse de maracujá", "Mousse de limão", "Bombom", "Beijinho", "Paçoca", "Mousse de Oreo"],
+  bolosRecheiosPremium: ["Nata com morango", "Ninho com Nutella", "Ferrero Rocher", "Brigadeiro c/ frutas vermelhas", "Churros", "Coco queimado c/ doce de leite", "Nata com pêssego", "Pistache c/ frutas vermelhas", "Prestígio"]
 };
