@@ -10,7 +10,7 @@ var data = {
     ["Brownie Recheado Casadinho", "7x7", 17.90]
   ],
   brigadeiroes: [
-    ["Brigadeirão de Ninho com Nutella", "", 17.99],
+    ["Brigadeirão de Ninho com Nutella", "", 17.99, "Captura%20de%20tela%202026-11-30%20165832.png"],
     ["Brigadeirão Tradicional", "", 15, "Captura%20de%20tela%202026-11-30%20165827.png"],
     ["Brigadeirão de Ninho com Uva Verde", "", 17.99]
   ],
