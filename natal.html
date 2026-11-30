@@ -216,7 +216,7 @@
     <div class="atencao reveal">
       <p class="at-tit">⚠️ Atenção!</p>
       <p>Aceito encomendas até o dia <b>19/12</b> com até <b>24h de antecedência</b>, mediante a um sinal de <b>50%</b>.</p>
-      <p><b>Não faço entrega.</b> O cliente deverá buscar o pedido no dia <b>24/12 até às 18h</b>.</p>
+      <p><b>Não faço entrega.</b> O cliente deverá buscar o pedido no dia <b>24/12/2026 até às 18:00</b>.</p>
       <p>Pagamento via <b>Pix, dinheiro em espécie ou cartão</b>.</p>
     </div>
 
@@ -263,7 +263,7 @@
       <input id="c-tel" type="tel" placeholder="(00) 90000-0000">
       <label for="c-sabor">Sabores escolhidos</label>
       <input id="c-sabor" type="text" placeholder="Ex: Bolo Red Velvet, Torta de limão...">
-      <p class="dica">🎄 Retirada no dia 24/12 até às 18h. Encomendas até 19/12 com sinal de 50%.</p>
+      <p class="dica">🎄 Retirada no dia 24/12/2026 até às 18:00. Encomendas até 19/12 com sinal de 50%.</p>
       <label for="c-obs">Observações (opcional)</label>
       <input id="c-obs" type="text" placeholder="Ex: data da retirada, recado...">
     </div>
@@ -436,7 +436,7 @@
       if (tel) msg += "\nTelefone: " + tel;
       if (sabor) msg += "\nSabores: " + sabor;
       if (obs) msg += "\nObservações: " + obs;
-      msg += "\n\n📌 Retirada no dia 24/12 até às 18h • sinal de 50% para confirmar.";
+      msg += "\n\n📌 Retirada no dia 24/12/2026 até às 18:00 • sinal de 50% para confirmar.";
       if (PIX_CHAVE) msg += "\n\n💳 Pix: " + PIX_CHAVE + " (" + PIX_TITULAR + ")";
       window.open("https://wa.me/" + WHATS + "?text=" + encodeURIComponent(msg), "_blank");
     };
