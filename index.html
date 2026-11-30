@@ -64,6 +64,8 @@
       filter: drop-shadow(0 2px 4px rgba(214,104,143,.25));
     }
     .tag { color: var(--muted); margin: 8px 0 0; font-weight: 700; letter-spacing: .3px }
+    .assina { color: var(--accent2); margin: 6px 0 0; font-weight: 800; font-size: 14.5px }
+    .local { color: var(--muted); margin: 3px 0 0; font-weight: 600; font-size: 13.5px }
     .divisor { width: 110px; height: 3px; margin: 14px auto 0; border-radius: 3px;
       background: linear-gradient(90deg, transparent, var(--accent2), transparent) }
 
@@ -83,6 +85,24 @@
     .item .nome { font-weight: 700; font-size: 16.5px; color: var(--ink) }
     .item .desc { color: var(--muted); font-size: 13px }
     .item .desc b { color: var(--accent); font-weight: 800 }
+
+    .bolo-card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 16px 18px; margin-bottom: 16px; box-shadow: 0 3px 12px rgba(214,104,143,.08) }
+    .bolo-card h4 { font-family: 'Pacifico', cursive; color: var(--accent); font-size: 22px; margin: 0 0 4px; text-align: center }
+    .bolo-card .cols { display: grid; grid-template-columns: 1fr auto auto; gap: 6px 14px; font-size: 14.5px; margin-top: 6px }
+    .bolo-card .cols .hd { font-weight: 800; color: var(--accent2); font-size: 12px; text-transform: uppercase; letter-spacing: .4px; border-bottom: 1px solid var(--line); padding-bottom: 4px }
+    .bolo-card .cols .tam { color: var(--ink); font-weight: 700 }
+    .bolo-card .cols .pr { text-align: right; color: var(--accent); font-weight: 800; white-space: nowrap }
+    .bolo-card .cols .pr span { display: block; color: var(--muted); font-size: 11px; font-weight: 700; text-transform: uppercase }
+
+    .listas { display: grid; grid-template-columns: 1fr 1fr; gap: 14px }
+    .listas .bloco { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 14px 16px; box-shadow: 0 3px 12px rgba(214,104,143,.08) }
+    .listas .bloco.full { grid-column: 1 / -1 }
+    .listas h4 { font-family: 'Pacifico', cursive; color: var(--accent); font-size: 20px; margin: 0 0 8px; text-align: center }
+    .listas ul { margin: 0; padding-left: 18px }
+    .listas li { font-size: 14px; margin: 3px 0; color: var(--ink) }
+    .listas .sub { color: var(--accent2); font-weight: 800; font-size: 12px; text-transform: uppercase; letter-spacing: .4px; margin: 2px 0 4px }
+
+    .aviso-bolo { background: #fdf2f7; border: 1px dashed var(--accent2); border-radius: 14px; padding: 12px 16px; margin: 4px 0 8px; font-size: 13.5px; font-weight: 600; color: var(--ink); text-align: center }
 
     .reveal { opacity: 0; transform: translateY(16px); transition: opacity .5s ease, transform .5s ease }
     .reveal.show { opacity: 1; transform: none }
@@ -149,6 +169,9 @@
       .brilhos, .bar button, .logo { animation: none !important }
       .reveal { opacity: 1; transform: none }
     }
+    @media (max-width: 420px) {
+      .listas { grid-template-columns: 1fr }
+    }
   </style>
 </head>
 
@@ -159,6 +182,8 @@
       <img class="logo" id="logo" src="logo.png" alt="Doces da Fran">
       <h1 class="titulo">Doces da Fran</h1>
       <p class="tag">🍫 Feito com amor e muito chocolate ✨</p>
+      <p class="assina">Francielli Flores Freitas</p>
+      <p class="local">📍 Humaitá • Porto Alegre - RS</p>
       <div class="divisor"></div>
     </header>
 
@@ -181,6 +206,18 @@
     <div class="cat-wrap"><div class="cat">🎂 Tortas Recheadas</div></div>
     <p class="cat-nota">Rende 15 fatias • perfeita pra comemorar 🎉</p>
     <div id="tortas"></div>
+
+    <div class="cat-wrap"><div class="cat">🎂 Bolos</div></div>
+    <p class="cat-nota">Sob encomenda • escolha tamanho, massa e até 2 recheios 🎉</p>
+    <div class="aviso-bolo">🎀 Topos de bolo já inclusos no valor! • Escolha até dois sabores de recheio</div>
+    <div id="bolos-redondos" class="bolo-card reveal"></div>
+    <div id="bolos-retangulares" class="bolo-card reveal"></div>
+    <div class="listas">
+      <div class="bloco reveal"><h4>🧁 Massas</h4><ul id="bolos-massas"></ul></div>
+      <div class="bloco reveal"><h4>💗 Recheios</h4><div class="sub">Simples</div><ul id="bolos-rec-simples"></ul></div>
+      <div class="bloco full reveal"><div class="sub">Premium</div><ul id="bolos-rec-premium"></ul></div>
+    </div>
+    <div class="aviso-bolo">💰 Pagamento: 50% na encomenda e o restante pode ser pago no dia da retirada. • Faça sua encomenda pelo WhatsApp!</div>
 
     <div class="pix" id="pix-box">
       <p class="pix-tit">💳 Pagamento via Pix</p>
@@ -237,7 +274,7 @@
 
   <script src="menu.js"></script>
   <script>
-    var WHATS = "0000000000";
+    var WHATS = "5551984591423";
     var INSTA = "";
     var PIX_CHAVE = "";
     var PIX_TITULAR = "";
@@ -331,11 +368,47 @@
       });
     }
 
+    function renderBoloTabela(id, titulo, list) {
+      var box = document.getElementById(id);
+      if (!box || !list) return;
+      var h = document.createElement("h4"); h.textContent = titulo; box.appendChild(h);
+      var g = document.createElement("div"); g.className = "cols";
+      var h1 = document.createElement("div"); h1.className = "hd"; h1.textContent = "Tamanho";
+      var h2 = document.createElement("div"); h2.className = "hd"; h2.style.textAlign = "right"; h2.textContent = "Simples";
+      var h3 = document.createElement("div"); h3.className = "hd"; h3.style.textAlign = "right"; h3.textContent = "Premium";
+      g.append(h1, h2, h3);
+      var mapa = {};
+      list.forEach(function (it) {
+        var tam = it[0], tipo = it[1], preco = it[2];
+        if (!mapa[tam]) mapa[tam] = {};
+        mapa[tam][tipo] = preco;
+      });
+      Object.keys(mapa).forEach(function (tam) {
+        var t = document.createElement("div"); t.className = "tam"; t.textContent = tam;
+        var s = document.createElement("div"); s.className = "pr"; s.textContent = mapa[tam]["Simples"] != null ? fmt(mapa[tam]["Simples"]) : "—";
+        var p = document.createElement("div"); p.className = "pr"; p.textContent = mapa[tam]["Premium"] != null ? fmt(mapa[tam]["Premium"]) : "—";
+        g.append(t, s, p);
+      });
+      box.appendChild(g);
+    }
+
+    function renderLista(id, arr) {
+      var ul = document.getElementById(id);
+      if (!ul || !arr) return;
+      arr.forEach(function (x) { var li = document.createElement("li"); li.textContent = x; ul.appendChild(li); });
+    }
+
     render("brownies", "brownies", data.brownies);
     render("recheados", "recheados", data.recheados);
     render("brigadeiroes", "brigadeiroes", data.brigadeiroes);
     render("copos", "copos", data.copos);
     render("tortas", "tortas", data.tortas);
+
+    renderBoloTabela("bolos-redondos", "⭕ Redondos", data.bolosRedondos);
+    renderBoloTabela("bolos-retangulares", "▭ Retangulares", data.bolosRetangulares);
+    renderLista("bolos-massas", data.bolosMassas);
+    renderLista("bolos-rec-simples", data.bolosRecheiosSimples);
+    renderLista("bolos-rec-premium", data.bolosRecheiosPremium);
 
     (function () {
       var els = document.querySelectorAll(".reveal");
