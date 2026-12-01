@@ -208,7 +208,7 @@
     <div class="natal-banner reveal">
       <div class="nb-top">🎄 ✨ 🎁 ✨ 🎄</div>
       <div class="nb-tit">Especial de Natal</div>
-      <p class="nb-sub">Bolos, salgados e tortas para sua ceia! Encomendas abertas 🥰</p>
+      <p class="nb-sub">Bolos, salgados, tortas e panetones para sua ceia! Encomendas abertas 🥰</p>
       <a class="nb-btn" href="natal.html">🎄 Ver Cardápio de Natal</a>
     </div>
 
@@ -254,14 +254,6 @@
       <div class="bloco full reveal"><div class="sub">Premium</div><ul id="bolos-rec-premium"></ul></div>
     </div>
     <div class="aviso-bolo">💰 Pagamento: 50% na encomenda e o restante pode ser pago no dia da retirada. • Faça sua encomenda pelo WhatsApp!</div>
-
-    <div class="cat-wrap"><div class="cat">🍞 Panetones</div></div>
-    <p class="cat-nota">Especiais de Natal • escolha o tamanho e turbine com adicionais 🎄</p>
-    <div id="panetones"></div>
-    <div class="listas">
-      <div class="bloco full reveal"><h4>➕ Adicionais</h4><ul id="panetones-adicionais"></ul></div>
-    </div>
-    <div class="aviso-bolo">🎁 Monte seu panetone com os adicionais e combine tudo pelo WhatsApp!</div>
 
     <div class="pix" id="pix-box">
       <p class="pix-tit">💳 Pagamento via Pix</p>
@@ -450,12 +442,7 @@
     function renderLista(id, arr) {
       var ul = document.getElementById(id);
       if (!ul || !arr) return;
-      arr.forEach(function (x) {
-        var li = document.createElement("li");
-        if (Array.isArray(x)) { li.innerHTML = x[0] + " — <b style='color:var(--accent)'>" + fmt(x[2]) + "</b>"; }
-        else { li.textContent = x; }
-        ul.appendChild(li);
-      });
+      arr.forEach(function (x) { var li = document.createElement("li"); li.textContent = x; ul.appendChild(li); });
     }
 
     function renderGaleria(id, arr) {
@@ -474,11 +461,9 @@
     render("brigadeiros-cento", "brigadeiros-cento", data.brigadeirosCento);
     render("copos", "copos", data.copos);
     render("tortas", "tortas", data.tortas);
-    render("panetones", "panetones", data.panetones);
 
     renderLista("brig-sabores-trad", data.brigadeirosSaboresTrad);
     renderLista("brig-sabores-gourmet", data.brigadeirosSaboresGourmet);
-    renderLista("panetones-adicionais", data.panetonesAdicionais);
 
     renderGaleria("bolos-fotos", data.bolosFotos);
     renderBoloTabela("bolos-redondos", "⭕ Redondos", data.bolosRedondos);
