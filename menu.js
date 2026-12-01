@@ -32,7 +32,7 @@ var data = {
   ],
   panetones: [
     ["Panetone de Gotas de Chocolate 500g", "", 25, "Captura%20de%20tela%202026-12-01%20201357.png"],
-    ["Panetone de Gotas de Chocolate 250g", "", 15],
+    ["Panetone de Gotas de Chocolate 250g", "", 15, "Captura%20de%20tela%202026-12-01%20201404.png"],
     ["Panetone de Frutas Cristalizadas 500g", "", 20],
     ["Panetone de Frutas Cristalizadas 250g", "", 12],
     ["Panetone Recheado 500g", "brigadeiro ou ninho", 99.90],
