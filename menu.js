@@ -30,6 +30,21 @@ var data = {
     ["Torta Recheada de Brigadeiro", "rende 15 fatias • 1 camada de recheio + cobertura • retangular", 75.90],
     ["Torta Recheada de Brigadeiro de Ninho", "rende 15 fatias • 1 camada de recheio + cobertura • retangular", 75.90]
   ],
+  panetones: [
+    ["Panetone de Gotas de Chocolate 500g", "", 25],
+    ["Panetone de Gotas de Chocolate 250g", "", 15],
+    ["Panetone de Frutas Cristalizadas 500g", "", 20],
+    ["Panetone de Frutas Cristalizadas 250g", "", 12],
+    ["Panetone Recheado 500g", "brigadeiro ou ninho", 99.90],
+    ["Panetone Recheado 250g", "brigadeiro ou ninho", 59.90]
+  ],
+  panetonesAdicionais: [
+    ["5 Brigadeiros (tradicional ou ninho)", "", 10],
+    ["Creme de Pistache", "", 6],
+    ["Calda de Frutas Vermelhas", "", 6],
+    ["Nutella", "", 7],
+    ["Sacola Natalina para Presente", "", 4]
+  ],
   bolosRedondos: [
     ["10cm • 10 fatias", "Simples", 99.90],
     ["10cm • 10 fatias", "Premium", 119.90],
