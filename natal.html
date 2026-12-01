@@ -103,6 +103,13 @@
     .tamanhos .tam-badge { background: var(--accent2); color: #fff; font-weight: 800; border-radius: 999px; width: 30px; height: 30px; display: inline-flex; align-items: center; justify-content: center; flex: none }
     .tamanhos .tam-txt { color: var(--ink); font-weight: 600; font-size: 14.5px }
 
+    .adicionais { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 16px 18px; margin-bottom: 12px; box-shadow: 0 3px 12px rgba(0,0,0,.22) }
+    .adicionais h4 { font-family: 'Pacifico', cursive; color: var(--accent); font-size: 19px; margin: 0 0 10px; text-align: center }
+    .adicionais ul { margin: 0; padding: 0; list-style: none }
+    .adicionais li { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 14px; color: var(--ink) }
+    .adicionais li:last-child { border-bottom: 0 }
+    .adicionais li b { color: var(--accent); font-weight: 800; white-space: nowrap }
+
     .reveal { opacity: 0; transform: translateY(16px); transition: opacity .5s ease, transform .5s ease }
     .reveal.show { opacity: 1; transform: none }
 
@@ -205,6 +212,14 @@
       <div class="chips" id="sabores-tortas"></div>
     </div>
     <div id="nataltortas"></div>
+
+    <div class="cat-wrap"><div class="cat">🍞 Panetones</div></div>
+    <p class="cat-nota">Especiais de Natal • escolha o tamanho e turbine com adicionais 🎄</p>
+    <div id="panetones"></div>
+    <div class="adicionais reveal">
+      <h4>➕ Adicionais</h4>
+      <ul id="panetones-adicionais"></ul>
+    </div>
 
     <div class="tamanhos reveal">
       <p class="tam-tit">📏 Informações sobre tamanhos</p>
@@ -349,12 +364,24 @@
       arr.forEach(function (x) { var c = document.createElement("span"); c.className = "chip"; c.textContent = x; box.appendChild(c); });
     }
 
+    function renderAdicionais(id, arr) {
+      var ul = document.getElementById(id);
+      if (!ul || !arr) return;
+      arr.forEach(function (x) {
+        var li = document.createElement("li");
+        li.innerHTML = "<span>" + x[0] + "</span><b>" + fmt(x[2]) + "</b>";
+        ul.appendChild(li);
+      });
+    }
+
     render("natalbolos", "natalbolos", data.natalBolos);
     render("natalsalgados", "natalsalgados", data.natalSalgados);
     render("nataltortas", "nataltortas", data.natalTortas);
+    render("panetones", "panetones", data.panetones);
     renderChips("sabores-bolos", data.natalSaboresBolos);
     renderChips("sabores-salgados", data.natalSaboresSalgados);
     renderChips("sabores-tortas", data.natalSaboresTortas);
+    renderAdicionais("panetones-adicionais", data.panetonesAdicionais);
 
     (function () {
       var els = document.querySelectorAll(".reveal");
