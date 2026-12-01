@@ -31,7 +31,7 @@ var data = {
     ["Torta Recheada de Brigadeiro de Ninho", "rende 15 fatias • 1 camada de recheio + cobertura • retangular", 75.90]
   ],
   panetones: [
-    ["Panetone de Gotas de Chocolate 500g", "", 25],
+    ["Panetone de Gotas de Chocolate 500g", "", 25, "Captura%20de%20tela%202026-12-01%20201357.png"],
     ["Panetone de Gotas de Chocolate 250g", "", 15],
     ["Panetone de Frutas Cristalizadas 500g", "", 20],
     ["Panetone de Frutas Cristalizadas 250g", "", 12],
