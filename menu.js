@@ -35,8 +35,10 @@ var data = {
     ["Panetone de Gotas de Chocolate 250g", "", 15, "Captura%20de%20tela%202026-12-01%20201404.png"],
     ["Panetone de Frutas Cristalizadas 500g", "", 20],
     ["Panetone de Frutas Cristalizadas 250g", "", 12],
-    ["Panetone Recheado 500g", "brigadeiro ou ninho", 99.90, "Captura%20de%20tela%202026-12-01%20201413.png"],
-    ["Panetone Recheado 250g", "brigadeiro ou ninho", 59.90, "Captura%20de%20tela%202026-12-01%20201451.png"]
+    ["Panetone Recheado de Ninho 500g", "", 99.90, "Captura%20de%20tela%202026-12-01%20201413.png"],
+    ["Panetone Recheado de Ninho 250g", "", 59.90, "Captura%20de%20tela%202026-12-01%20201451.png"],
+    ["Panetone Recheado de Brigadeiro 500g", "", 99.90, "Captura%20de%20tela%202026-12-01%20201433.png"],
+    ["Panetone Recheado de Brigadeiro 250g", "", 59.90, "Captura%20de%20tela%202026-12-01%20201440.png"]
   ],
   panetonesAdicionais: [
     ["5 Brigadeiros (tradicional ou ninho)", "", 10],
