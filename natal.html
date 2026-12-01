@@ -195,6 +195,14 @@
       <div class="divisor"></div>
     </header>
 
+    <div class="cat-wrap"><div class="cat">🍞 Panetones</div></div>
+    <p class="cat-nota">Especiais de Natal • escolha o tamanho e turbine com adicionais 🎄</p>
+    <div id="panetones"></div>
+    <div class="adicionais reveal">
+      <h4>➕ Adicionais</h4>
+      <ul id="panetones-adicionais"></ul>
+    </div>
+
     <div class="cat-wrap"><div class="cat">🎂 Bolos Recheados</div></div>
     <p class="cat-nota">Com decorações natalinas ✨ • escolha o sabor ao pedir</p>
     <div class="sabores reveal">
@@ -218,14 +226,6 @@
       <div class="chips" id="sabores-tortas"></div>
     </div>
     <div id="nataltortas"></div>
-
-    <div class="cat-wrap"><div class="cat">🍞 Panetones</div></div>
-    <p class="cat-nota">Especiais de Natal • escolha o tamanho e turbine com adicionais 🎄</p>
-    <div id="panetones"></div>
-    <div class="adicionais reveal">
-      <h4>➕ Adicionais</h4>
-      <ul id="panetones-adicionais"></ul>
-    </div>
 
     <div class="tamanhos reveal">
       <p class="tam-tit">📏 Informações sobre tamanhos</p>
@@ -395,10 +395,10 @@
       });
     }
 
+    render("panetones", "panetones", data.panetones);
     render("natalbolos", "natalbolos", data.natalBolos);
     render("natalsalgados", "natalsalgados", data.natalSalgados);
     render("nataltortas", "nataltortas", data.natalTortas);
-    render("panetones", "panetones", data.panetones);
     renderChips("sabores-bolos", data.natalSaboresBolos);
     renderChips("sabores-salgados", data.natalSaboresSalgados);
     renderChips("sabores-tortas", data.natalSaboresTortas);
